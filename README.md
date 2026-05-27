@@ -1,0 +1,1 @@
+# alternative-spotterviz-icon
